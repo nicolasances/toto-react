@@ -1,5 +1,7 @@
 # toto-react
 
+**DEPRECATED** 
+
 A shared React component library for the Toto PWA ecosystem. It provides reusable UI components, hooks, contexts, and API clients used across Toto applications, as well as Next.js API route handlers for backend features such as speech-to-text (STT) and text-to-speech (TTS).
 
 ## Installation
